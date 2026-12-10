@@ -12,19 +12,25 @@ export const realSites: WebsiteData[] = [
     "likes": 343,
     "topColors": [
       {
-        "hex": "#ffffff",
+        "hex": "#FFF",
         "name": "Custom",
         "percentage": 8,
         "usage": "Primary"
       },
       {
-        "hex": "#0f62fe",
+        "hex": "#C6C6C6",
         "name": "Custom",
-        "percentage": 6,
+        "percentage": 8,
         "usage": "Primary"
       },
       {
-        "hex": "#c6c6c6",
+        "hex": "#F4F4F4",
+        "name": "Custom",
+        "percentage": 7,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#0F62FE",
         "name": "Custom",
         "percentage": 6,
         "usage": "Primary"
@@ -32,17 +38,11 @@ export const realSites: WebsiteData[] = [
       {
         "hex": "#161616",
         "name": "Custom",
-        "percentage": 6,
-        "usage": "Primary"
-      },
-      {
-        "hex": "#8d8d8d",
-        "name": "Custom",
         "percentage": 5,
         "usage": "Primary"
       },
       {
-        "hex": "#f4f4f4",
+        "hex": "#E0E0E0",
         "name": "Custom",
         "percentage": 5,
         "usage": "Primary"
@@ -50,971 +50,1655 @@ export const realSites: WebsiteData[] = [
     ],
     "allColors": [
       {
-        "hex": "#ffffff",
+        "hex": "#FFF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 8,
+        "usage": "General"
       },
       {
-        "hex": "#0f62fe",
+        "hex": "#C6C6C6",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 8,
+        "usage": "General"
       },
       {
-        "hex": "#c6c6c6",
+        "hex": "#F4F4F4",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 7,
+        "usage": "General"
+      },
+      {
+        "hex": "#0F62FE",
+        "name": "Custom",
+        "percentage": 6,
+        "usage": "General"
       },
       {
         "hex": "#161616",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 5,
+        "usage": "General"
       },
       {
-        "hex": "#8d8d8d",
+        "hex": "#E0E0E0",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 5,
+        "usage": "General"
       },
       {
-        "hex": "#f4f4f4",
+        "hex": "#8D8D8D",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 4,
+        "usage": "General"
       },
       {
-        "hex": "#e0e0e0",
+        "hex": "#E8E8E8",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 3,
+        "usage": "General"
       },
       {
         "hex": "#525252",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 3,
+        "usage": "General"
       },
       {
-        "hex": "#4589ff",
+        "hex": "#D1D1D1",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 3,
+        "usage": "General"
+      },
+      {
+        "hex": "#A8A8A8",
+        "name": "Custom",
+        "percentage": 3,
+        "usage": "General"
       },
       {
         "hex": "#393939",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 3,
+        "usage": "General"
       },
       {
-        "hex": "#6f6f6f",
+        "hex": "#0043CE",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 3,
+        "usage": "General"
       },
       {
-        "hex": "#e8e8e8",
+        "hex": "#6F6F6F",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 2,
+        "usage": "General"
       },
       {
-        "hex": "#a8a8a8",
+        "hex": "#78A9FF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 2,
+        "usage": "General"
+      },
+      {
+        "hex": "#4589FF",
+        "name": "Custom",
+        "percentage": 2,
+        "usage": "General"
+      },
+      {
+        "hex": "#DA1E28",
+        "name": "Custom",
+        "percentage": 2,
+        "usage": "General"
       },
       {
         "hex": "#262626",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 2,
+        "usage": "General"
       },
       {
-        "hex": "#78a9ff",
+        "hex": "#F1C21B",
         "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0043ce",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#d1d1d1",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#000000",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#a6c8ff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#f1c21b",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#da1e28",
-        "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
       },
       {
         "hex": "#474747",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#D0E2FF",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#002D9C",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#0050E6",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#A6C8FF",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
       },
       {
         "hex": "#636363",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
       },
       {
-        "hex": "#5e5e5e",
+        "hex": "#BE95FF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
       },
       {
-        "hex": "#8a3ffc",
+        "hex": "#8A3FFC",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
       },
       {
-        "hex": "#d0e2ff",
+        "hex": "#42BE65",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
       },
       {
-        "hex": "#002d9c",
+        "hex": "#FA4D56",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
       },
       {
-        "hex": "#24a148",
+        "hex": "#24A148",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
       },
       {
-        "hex": "#be95ff",
+        "hex": "#5E5E5E",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
       },
       {
-        "hex": "#42be65",
+        "hex": "#FF8389",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 1,
+        "usage": "General"
       },
       {
-        "hex": "#fa4d56",
+        "hex": "#FF832B",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#333333",
+        "hex": "#750E13",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#ff8389",
+        "hex": "#B81921",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#ff832b",
+        "hex": "#FFD7D9",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#0050e6",
+        "hex": "#A2191F",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#a56eff",
+        "hex": "#FFD6E8",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#750e13",
+        "hex": "#9F1853",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#b81921",
+        "hex": "#E8DAFF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#6929c4",
+        "hex": "#6929C4",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#00539a",
+        "hex": "#BAE6FF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#e8daff",
+        "hex": "#00539A",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#bae6ff",
+        "hex": "#9EF0F0",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#a7f0ba",
+        "hex": "#005D5D",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#ffd7d9",
+        "hex": "#A7F0BA",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#ffd6e8",
+        "hex": "#0E6027",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#9ef0f0",
+        "hex": "#EDF5FF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#a2191f",
+        "hex": "#EAF1FF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#9f1853",
+        "hex": "#E9EFFA",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#005d5d",
+        "hex": "#A0C3FF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#0e6027",
+        "hex": "#FFC2C5",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#202d45",
+        "hex": "#FFBDDA",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#1e283a",
+        "hex": "#DCC7FF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#4870b5",
+        "hex": "#B8D3FF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#edf5ff",
+        "hex": "#99DAFF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#ee5396",
+        "hex": "#57E5E5",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#eaf1ff",
+        "hex": "#74E792",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#e9effa",
+        "hex": "#33B1FF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#a0c3ff",
+        "hex": "#08BDBA",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#1192e8",
+        "hex": "#FF7EB6",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#009d9a",
+        "hex": "#A2A9B0",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#f6f2ff",
+        "hex": "#ADA8A8",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#08bdba",
+        "hex": "#DDE1E6",
         "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#e5e0df",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#001d6c",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#292929",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#33b1ff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#ffc2c5",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#ffbdda",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#dcc7ff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#b8d3ff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#99daff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#57e5e5",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#74e792",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#dde1e6",
-        "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
         "hex": "#121619",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#cdd3da",
+        "hex": "#CDD3DA",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
+      },
+      {
+        "hex": "#E5E0DF",
+        "name": "Custom",
+        "percentage": 0,
+        "usage": "General"
       },
       {
         "hex": "#171414",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#d8d0cf",
+        "hex": "#D8D0CF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#001141",
+        "hex": "#333",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#c21e25",
+        "hex": "#A56EFF",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#bf1d63",
+        "hex": "#202D45",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#7c3dd6",
+        "hex": "#1E283A",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#0053ff",
+        "hex": "#4870B5",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#0066bd",
+        "hex": "#C21E25",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
+      },
+      {
+        "hex": "#BF1D63",
+        "name": "Custom",
+        "percentage": 0,
+        "usage": "General"
+      },
+      {
+        "hex": "#7C3DD6",
+        "name": "Custom",
+        "percentage": 0,
+        "usage": "General"
+      },
+      {
+        "hex": "#0053FF",
+        "name": "Custom",
+        "percentage": 0,
+        "usage": "General"
+      },
+      {
+        "hex": "#0066BD",
+        "name": "Custom",
+        "percentage": 0,
+        "usage": "General"
       },
       {
         "hex": "#007070",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#11742f",
+        "hex": "#11742F",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#878d96",
+        "hex": "#1192E8",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#8f8b8b",
+        "hex": "#009D9A",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#4d5358",
+        "hex": "#EE5396",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#f2f4f8",
+        "hex": "#878D96",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#5d646a",
+        "hex": "#8F8B8B",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
+      },
+      {
+        "hex": "#4D5358",
+        "name": "Custom",
+        "percentage": 0,
+        "usage": "General"
+      },
+      {
+        "hex": "#F2F4F8",
+        "name": "Custom",
+        "percentage": 0,
+        "usage": "General"
+      },
+      {
+        "hex": "#5D646A",
+        "name": "Custom",
+        "percentage": 0,
+        "usage": "General"
       },
       {
         "hex": "#565151",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#f7f3f2",
+        "hex": "#F7F3F2",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
         "hex": "#696363",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#ff7eb6",
+        "hex": "#7A7A7A",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#a2a9b0",
+        "hex": "#FFB3B8",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#ada8a8",
+        "hex": "#001D6C",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#7a7a7a",
+        "hex": "#292929",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#ffb3b8",
+        "hex": "#000",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#e5f6ff",
+        "hex": "#E5E5E5",
         "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
-        "hex": "#d4bbff",
+        "hex": "#4C4C4C",
         "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#4c4c4c",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#007d79",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#d02670",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#e5e5e5",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#dcdcdc",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#198038",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#003a6d",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#491d8b",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0062fe",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0039c7",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#044317",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0072c3",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#eeeeee",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#012749",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#f5f5f5",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#cccccc",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#272727",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0f7ec8",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#7822fb",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#208e3f",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#008a87",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#e3176f",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#b81922",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0353e9",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#3c3838",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#e4ebec",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#c9dbe3",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#5e6568",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#f5feff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#f7fdfd",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#cceeff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#00498a",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#ede5ff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#5b24ad",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#c7c7c7",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#740937",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#004144",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#515151",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#31135e",
-        "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       },
       {
         "hex": "#353535",
         "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#96eded",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#d6f5fa",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#125af8",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0055ff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#ffebf7",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#dbdbff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#b589fa",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#fea9af",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#808080",
-        "name": "Custom",
-        "percentage": 0
+        "percentage": 0,
+        "usage": "General"
       }
     ],
     "trendingColors": [],
-    "lastUpdated": "2026-02-02T18:45:09.210Z",
-    "versions": [],
-    "textColors": [
+    "lastUpdated": "2026-12-10T14:22:50.353Z",
+    "versions": [
       {
-        "hex": "#161616",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#ffffff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#525252",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0f62fe",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0043ce",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#da1e28",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#8d8d8d",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#8a3ffc",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#f4f4f4",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#6f6f6f",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#a6c8ff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#6929c4",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#00539a",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#78a9ff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#c6c6c6",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0062fe",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#333333",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0072c3",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#002d9c",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#1192e8",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#24a148",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#009d9a",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#ee5396",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#272727",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#044317",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#3c3838",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#003a6d",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#491d8b",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#33b1ff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#a56eff",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#42be65",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#08bdba",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#fa4d56",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#515151",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#a2191f",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#9f1853",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#005d5d",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#0e6027",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#121619",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#171414",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#e0e0e0",
-        "name": "Custom",
-        "percentage": 0
-      },
-      {
-        "hex": "#a8a8a8",
-        "name": "Custom",
-        "percentage": 0
+        "version": "v1.0",
+        "date": "2026-02-02T18:45:09.210Z",
+        "colors": [
+          {
+            "hex": "#ffffff",
+            "name": "Custom",
+            "percentage": 8,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#0f62fe",
+            "name": "Custom",
+            "percentage": 6,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#c6c6c6",
+            "name": "Custom",
+            "percentage": 6,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#161616",
+            "name": "Custom",
+            "percentage": 6,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#8d8d8d",
+            "name": "Custom",
+            "percentage": 5,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#f4f4f4",
+            "name": "Custom",
+            "percentage": 5,
+            "usage": "Primary"
+          }
+        ],
+        "topColors": [
+          {
+            "hex": "#ffffff",
+            "name": "Custom",
+            "percentage": 8,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#0f62fe",
+            "name": "Custom",
+            "percentage": 6,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#c6c6c6",
+            "name": "Custom",
+            "percentage": 6,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#161616",
+            "name": "Custom",
+            "percentage": 6,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#8d8d8d",
+            "name": "Custom",
+            "percentage": 5,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#f4f4f4",
+            "name": "Custom",
+            "percentage": 5,
+            "usage": "Primary"
+          }
+        ],
+        "textColors": [
+          {
+            "hex": "#161616",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ffffff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#525252",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0f62fe",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0043ce",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#da1e28",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#8d8d8d",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#8a3ffc",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#f4f4f4",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#6f6f6f",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a6c8ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#6929c4",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#00539a",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#78a9ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#c6c6c6",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0062fe",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#333333",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0072c3",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#002d9c",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#1192e8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#24a148",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#009d9a",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ee5396",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#272727",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#044317",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#3c3838",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#003a6d",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#491d8b",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#33b1ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a56eff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#42be65",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#08bdba",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#fa4d56",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#515151",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a2191f",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#9f1853",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#005d5d",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0e6027",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#121619",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#171414",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e0e0e0",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a8a8a8",
+            "name": "Custom",
+            "percentage": 0
+          }
+        ],
+        "allColors": [
+          {
+            "hex": "#ffffff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0f62fe",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#c6c6c6",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#161616",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#8d8d8d",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#f4f4f4",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e0e0e0",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#525252",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#4589ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#393939",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#6f6f6f",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e8e8e8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a8a8a8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#262626",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#78a9ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0043ce",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#d1d1d1",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#000000",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a6c8ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#f1c21b",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#da1e28",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#474747",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#636363",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#5e5e5e",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#8a3ffc",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#d0e2ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#002d9c",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#24a148",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#be95ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#42be65",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#fa4d56",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#333333",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ff8389",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ff832b",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0050e6",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a56eff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#750e13",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#b81921",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#6929c4",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#00539a",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e8daff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#bae6ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a7f0ba",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ffd7d9",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ffd6e8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#9ef0f0",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a2191f",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#9f1853",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#005d5d",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0e6027",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#202d45",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#1e283a",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#4870b5",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#edf5ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ee5396",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#eaf1ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e9effa",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a0c3ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#1192e8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#009d9a",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#f6f2ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#08bdba",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e5e0df",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#001d6c",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#292929",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#33b1ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ffc2c5",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ffbdda",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#dcc7ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#b8d3ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#99daff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#57e5e5",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#74e792",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#dde1e6",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#121619",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#cdd3da",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#171414",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#d8d0cf",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#001141",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#c21e25",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#bf1d63",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#7c3dd6",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0053ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0066bd",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#007070",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#11742f",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#878d96",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#8f8b8b",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#4d5358",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#f2f4f8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#5d646a",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#565151",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#f7f3f2",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#696363",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ff7eb6",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#a2a9b0",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ada8a8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#7a7a7a",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ffb3b8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e5f6ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#d4bbff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#4c4c4c",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#007d79",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#d02670",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e5e5e5",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#dcdcdc",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#198038",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#003a6d",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#491d8b",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0062fe",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0039c7",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#044317",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0072c3",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#eeeeee",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#012749",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#f5f5f5",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#cccccc",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#272727",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0f7ec8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#7822fb",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#208e3f",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#008a87",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e3176f",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#b81922",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0353e9",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#3c3838",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#e4ebec",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#c9dbe3",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#5e6568",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#f5feff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#f7fdfd",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#cceeff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#00498a",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ede5ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#5b24ad",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#c7c7c7",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#740937",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#004144",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#515151",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#31135e",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#353535",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#96eded",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#d6f5fa",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#125af8",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#0055ff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#ffebf7",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#dbdbff",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#b589fa",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#fea9af",
+            "name": "Custom",
+            "percentage": 0
+          },
+          {
+            "hex": "#808080",
+            "name": "Custom",
+            "percentage": 0
+          }
+        ]
       }
     ],
+    "textColors": [],
     "quote": "I found I could say things with color and shapes that I couldn't say any other way."
   },
   {
@@ -20225,29 +20909,245 @@ export const realSites: WebsiteData[] = [
     "likes": 275,
     "topColors": [
       {
-        "hex": "#63513D",
+        "hex": "#FFF",
         "name": "Custom",
-        "percentage": 67,
+        "percentage": 13,
         "usage": "Primary"
       },
       {
-        "hex": "#F9F9F9",
+        "hex": "#666",
         "name": "Custom",
-        "percentage": 33,
+        "percentage": 10,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#3561A0",
+        "name": "Custom",
+        "percentage": 7,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#69C",
+        "name": "Custom",
+        "percentage": 6,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#80B82C",
+        "name": "Custom",
+        "percentage": 6,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#7CB22B",
+        "name": "Custom",
+        "percentage": 6,
         "usage": "Primary"
       }
     ],
     "allColors": [
       {
-        "hex": "#63513D",
+        "hex": "#FFF",
         "name": "Custom",
-        "percentage": 67,
+        "percentage": 13,
         "usage": "General"
       },
       {
-        "hex": "#F9F9F9",
+        "hex": "#666",
         "name": "Custom",
-        "percentage": 33,
+        "percentage": 10,
+        "usage": "General"
+      },
+      {
+        "hex": "#3561A0",
+        "name": "Custom",
+        "percentage": 7,
+        "usage": "General"
+      },
+      {
+        "hex": "#69C",
+        "name": "Custom",
+        "percentage": 6,
+        "usage": "General"
+      },
+      {
+        "hex": "#80B82C",
+        "name": "Custom",
+        "percentage": 6,
+        "usage": "General"
+      },
+      {
+        "hex": "#7CB22B",
+        "name": "Custom",
+        "percentage": 6,
+        "usage": "General"
+      },
+      {
+        "hex": "#DCD9D9",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "General"
+      },
+      {
+        "hex": "#E8E8E8",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "General"
+      },
+      {
+        "hex": "#B2D54A",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "General"
+      },
+      {
+        "hex": "#ADCF48",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "General"
+      },
+      {
+        "hex": "#F3EEE9",
+        "name": "Custom",
+        "percentage": 4,
+        "usage": "General"
+      },
+      {
+        "hex": "#006492",
+        "name": "Custom",
+        "percentage": 3,
+        "usage": "General"
+      },
+      {
+        "hex": "#036",
+        "name": "Custom",
+        "percentage": 3,
+        "usage": "General"
+      },
+      {
+        "hex": "#369",
+        "name": "Custom",
+        "percentage": 2,
+        "usage": "General"
+      },
+      {
+        "hex": "#DDD",
+        "name": "Custom",
+        "percentage": 2,
+        "usage": "General"
+      },
+      {
+        "hex": "#C6C6C6",
+        "name": "Custom",
+        "percentage": 2,
+        "usage": "General"
+      },
+      {
+        "hex": "#E2E2E2",
+        "name": "Custom",
+        "percentage": 2,
+        "usage": "General"
+      },
+      {
+        "hex": "#666699",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#DEEDFC",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#003366",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#CCCCCC",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#F8F8F8",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#F5F8FC",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#F9F5F5",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#999",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#E1E1E1",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#4AA6D6",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#DFF0D8",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#D6E9C6",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#3C763D",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#F2DEDE",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#EBCCD1",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#A94442",
+        "name": "Custom",
+        "percentage": 1,
+        "usage": "General"
+      },
+      {
+        "hex": "#726F6F",
+        "name": "Custom",
+        "percentage": 1,
         "usage": "General"
       }
     ],
@@ -20259,8 +21159,55 @@ export const realSites: WebsiteData[] = [
         "usage": "Trending"
       }
     ],
-    "lastUpdated": "2026-02-16T15:16:47.428Z",
+    "lastUpdated": "2026-12-10T14:22:50.385Z",
     "versions": [
+      {
+        "version": "v2.0",
+        "date": "2026-02-16T15:16:47.428Z",
+        "colors": [
+          {
+            "hex": "#63513D",
+            "name": "Custom",
+            "percentage": 67,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#F9F9F9",
+            "name": "Custom",
+            "percentage": 33,
+            "usage": "Primary"
+          }
+        ],
+        "topColors": [
+          {
+            "hex": "#63513D",
+            "name": "Custom",
+            "percentage": 67,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#F9F9F9",
+            "name": "Custom",
+            "percentage": 33,
+            "usage": "Primary"
+          }
+        ],
+        "textColors": [],
+        "allColors": [
+          {
+            "hex": "#63513D",
+            "name": "Custom",
+            "percentage": 67,
+            "usage": "General"
+          },
+          {
+            "hex": "#F9F9F9",
+            "name": "Custom",
+            "percentage": 33,
+            "usage": "General"
+          }
+        ]
+      },
       {
         "version": "v1.0",
         "date": "2026-02-02T18:45:09.244Z",
@@ -111020,47 +111967,124 @@ export const realSites: WebsiteData[] = [
     "likes": 182,
     "topColors": [
       {
-        "hex": "#212121",
+        "hex": "#FFF",
         "name": "Custom",
-        "percentage": 57,
+        "percentage": 45,
         "usage": "Primary"
       },
       {
-        "hex": "#FFFFFF",
+        "hex": "#0A34A1",
         "name": "Custom",
-        "percentage": 29,
+        "percentage": 27,
         "usage": "Primary"
       },
       {
-        "hex": "#252525",
+        "hex": "#69A2F7",
         "name": "Custom",
-        "percentage": 14,
+        "percentage": 18,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#002664",
+        "name": "Custom",
+        "percentage": 9,
         "usage": "Primary"
       }
     ],
     "allColors": [
       {
-        "hex": "#212121",
+        "hex": "#FFF",
         "name": "Custom",
-        "percentage": 57,
+        "percentage": 45,
         "usage": "General"
       },
       {
-        "hex": "#FFFFFF",
+        "hex": "#0A34A1",
         "name": "Custom",
-        "percentage": 29,
+        "percentage": 27,
         "usage": "General"
       },
       {
-        "hex": "#252525",
+        "hex": "#69A2F7",
         "name": "Custom",
-        "percentage": 14,
+        "percentage": 18,
+        "usage": "General"
+      },
+      {
+        "hex": "#002664",
+        "name": "Custom",
+        "percentage": 9,
         "usage": "General"
       }
     ],
     "trendingColors": [],
-    "lastUpdated": "2026-09-03T04:22:40.886Z",
+    "lastUpdated": "2026-12-10T14:22:50.474Z",
     "versions": [
+      {
+        "version": "v3.0",
+        "date": "2026-09-03T04:22:40.886Z",
+        "colors": [
+          {
+            "hex": "#212121",
+            "name": "Custom",
+            "percentage": 57,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#FFFFFF",
+            "name": "Custom",
+            "percentage": 29,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#252525",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "Primary"
+          }
+        ],
+        "topColors": [
+          {
+            "hex": "#212121",
+            "name": "Custom",
+            "percentage": 57,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#FFFFFF",
+            "name": "Custom",
+            "percentage": 29,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#252525",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "Primary"
+          }
+        ],
+        "textColors": [],
+        "allColors": [
+          {
+            "hex": "#212121",
+            "name": "Custom",
+            "percentage": 57,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFFFFF",
+            "name": "Custom",
+            "percentage": 29,
+            "usage": "General"
+          },
+          {
+            "hex": "#252525",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "General"
+          }
+        ]
+      },
       {
         "version": "v2.0",
         "date": "2026-02-16T15:16:47.971Z",
@@ -134022,191 +135046,293 @@ export const realSites: WebsiteData[] = [
     "likes": 202,
     "topColors": [
       {
-        "hex": "#000000",
-        "name": "Custom",
-        "percentage": 48,
-        "usage": "Primary"
-      },
-      {
         "hex": "#FFFFFF",
         "name": "Custom",
-        "percentage": 16,
+        "percentage": 82,
         "usage": "Primary"
       },
       {
         "hex": "#222222",
         "name": "Custom",
-        "percentage": 2,
+        "percentage": 9,
         "usage": "Primary"
       },
       {
-        "hex": "#012856",
+        "hex": "#000000",
         "name": "Custom",
-        "percentage": 2,
-        "usage": "Primary"
-      },
-      {
-        "hex": "#663300",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "Primary"
-      },
-      {
-        "hex": "#63CB11",
-        "name": "Custom",
-        "percentage": 2,
+        "percentage": 9,
         "usage": "Primary"
       }
     ],
     "allColors": [
       {
-        "hex": "#000000",
-        "name": "Custom",
-        "percentage": 48,
-        "usage": "General"
-      },
-      {
         "hex": "#FFFFFF",
         "name": "Custom",
-        "percentage": 16,
+        "percentage": 82,
         "usage": "General"
       },
       {
         "hex": "#222222",
         "name": "Custom",
-        "percentage": 2,
+        "percentage": 9,
         "usage": "General"
       },
       {
-        "hex": "#012856",
+        "hex": "#000000",
         "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#663300",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#63CB11",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#808080",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#0000FF",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#F5F5DC",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#FF0000",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#FFFFF0",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#FF6600",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#800080",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#22C1C3",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#FDBB2D",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#9013FE",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#FF3399",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#FBE1CA",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#DAA37F",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#6A2F12",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#401C0A",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#FFFF00",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#DAA520",
-        "name": "Custom",
-        "percentage": 2,
-        "usage": "General"
-      },
-      {
-        "hex": "#C0C0C0",
-        "name": "Custom",
-        "percentage": 2,
+        "percentage": 9,
         "usage": "General"
       }
     ],
     "trendingColors": [],
-    "lastUpdated": "2026-12-09T11:08:08.034Z",
+    "lastUpdated": "2026-12-10T14:22:50.489Z",
     "versions": [
+      {
+        "version": "v4.0",
+        "date": "2026-12-09T11:08:08.034Z",
+        "colors": [
+          {
+            "hex": "#000000",
+            "name": "Custom",
+            "percentage": 48,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#FFFFFF",
+            "name": "Custom",
+            "percentage": 16,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#222222",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#012856",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#663300",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#63CB11",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Primary"
+          }
+        ],
+        "topColors": [
+          {
+            "hex": "#000000",
+            "name": "Custom",
+            "percentage": 48,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#FFFFFF",
+            "name": "Custom",
+            "percentage": 16,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#222222",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#012856",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#663300",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#63CB11",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Primary"
+          }
+        ],
+        "textColors": [
+          {
+            "hex": "#FFFFFF",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "Text"
+          },
+          {
+            "hex": "#222222",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Text"
+          },
+          {
+            "hex": "#000000",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "Text"
+          }
+        ],
+        "allColors": [
+          {
+            "hex": "#000000",
+            "name": "Custom",
+            "percentage": 48,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFFFFF",
+            "name": "Custom",
+            "percentage": 16,
+            "usage": "General"
+          },
+          {
+            "hex": "#222222",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#012856",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#663300",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#63CB11",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#808080",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#0000FF",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#F5F5DC",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#FF0000",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFFFF0",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#FF6600",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#800080",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#22C1C3",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#FDBB2D",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#9013FE",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#FF3399",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#FBE1CA",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#DAA37F",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#6A2F12",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#401C0A",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFFF00",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#DAA520",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          },
+          {
+            "hex": "#C0C0C0",
+            "name": "Custom",
+            "percentage": 2,
+            "usage": "General"
+          }
+        ]
+      },
       {
         "version": "v4.0",
         "date": "2026-12-08T10:55:01.132Z",
@@ -134554,127 +135680,25 @@ export const realSites: WebsiteData[] = [
             "usage": "General"
           }
         ]
-      },
-      {
-        "version": "v4.0",
-        "date": "2026-12-01T15:51:53.200Z",
-        "colors": [
-          {
-            "hex": "#FFFFFF",
-            "name": "Custom",
-            "percentage": 67,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#222222",
-            "name": "Custom",
-            "percentage": 17,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#000000",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#F5F5F5",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "Primary"
-          }
-        ],
-        "topColors": [
-          {
-            "hex": "#FFFFFF",
-            "name": "Custom",
-            "percentage": 67,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#222222",
-            "name": "Custom",
-            "percentage": 17,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#000000",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#F5F5F5",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "Primary"
-          }
-        ],
-        "textColors": [
-          {
-            "hex": "#FFFFFF",
-            "name": "Custom",
-            "percentage": 67,
-            "usage": "Text"
-          },
-          {
-            "hex": "#222222",
-            "name": "Custom",
-            "percentage": 17,
-            "usage": "Text"
-          },
-          {
-            "hex": "#000000",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "Text"
-          }
-        ],
-        "allColors": [
-          {
-            "hex": "#FFFFFF",
-            "name": "Custom",
-            "percentage": 67,
-            "usage": "General"
-          },
-          {
-            "hex": "#222222",
-            "name": "Custom",
-            "percentage": 17,
-            "usage": "General"
-          },
-          {
-            "hex": "#000000",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "General"
-          },
-          {
-            "hex": "#F5F5F5",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "General"
-          }
-        ]
       }
     ],
     "textColors": [
       {
         "hex": "#FFFFFF",
         "name": "Custom",
-        "percentage": 14,
+        "percentage": 82,
         "usage": "Text"
       },
       {
         "hex": "#222222",
         "name": "Custom",
-        "percentage": 2,
+        "percentage": 9,
         "usage": "Text"
       },
       {
         "hex": "#000000",
         "name": "Custom",
-        "percentage": 2,
+        "percentage": 9,
         "usage": "Text"
       }
     ],
@@ -135122,59 +136146,197 @@ export const realSites: WebsiteData[] = [
     "likes": 271,
     "topColors": [
       {
-        "hex": "#82A7C8",
+        "hex": "#D6DCEC",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
         "usage": "Primary"
       },
       {
         "hex": "#E1EE92",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
         "usage": "Primary"
       },
       {
-        "hex": "#92C6A0",
+        "hex": "#4D5E78",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
         "usage": "Primary"
       },
       {
-        "hex": "#DAD2BD",
+        "hex": "#B8C57B",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#EFD5B0",
+        "name": "Custom",
+        "percentage": 15,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#91BFE3",
+        "name": "Custom",
+        "percentage": 15,
         "usage": "Primary"
       }
     ],
     "allColors": [
       {
-        "hex": "#82A7C8",
+        "hex": "#D6DCEC",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
         "usage": "General"
       },
       {
         "hex": "#E1EE92",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
         "usage": "General"
       },
       {
-        "hex": "#92C6A0",
+        "hex": "#4D5E78",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
         "usage": "General"
       },
       {
-        "hex": "#DAD2BD",
+        "hex": "#B8C57B",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
+        "usage": "General"
+      },
+      {
+        "hex": "#EFD5B0",
+        "name": "Custom",
+        "percentage": 15,
+        "usage": "General"
+      },
+      {
+        "hex": "#91BFE3",
+        "name": "Custom",
+        "percentage": 15,
+        "usage": "General"
+      },
+      {
+        "hex": "#DDE4E3",
+        "name": "Custom",
+        "percentage": 8,
         "usage": "General"
       }
     ],
     "trendingColors": [],
-    "lastUpdated": "2026-11-18T07:14:53.687Z",
+    "lastUpdated": "2026-12-10T14:22:50.490Z",
     "versions": [
+      {
+        "version": "v4.0",
+        "date": "2026-11-18T07:14:53.687Z",
+        "colors": [
+          {
+            "hex": "#82A7C8",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#E1EE92",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#92C6A0",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#DAD2BD",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Primary"
+          }
+        ],
+        "topColors": [
+          {
+            "hex": "#82A7C8",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#E1EE92",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#92C6A0",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#DAD2BD",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Primary"
+          }
+        ],
+        "textColors": [
+          {
+            "hex": "#82A7C8",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Text"
+          },
+          {
+            "hex": "#E1EE92",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Text"
+          },
+          {
+            "hex": "#92C6A0",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Text"
+          },
+          {
+            "hex": "#DAD2BD",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "Text"
+          }
+        ],
+        "allColors": [
+          {
+            "hex": "#82A7C8",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "General"
+          },
+          {
+            "hex": "#E1EE92",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "General"
+          },
+          {
+            "hex": "#92C6A0",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "General"
+          },
+          {
+            "hex": "#DAD2BD",
+            "name": "Custom",
+            "percentage": 25,
+            "usage": "General"
+          }
+        ]
+      },
       {
         "version": "v4.0",
         "date": "2026-10-29T05:37:17.546Z",
@@ -135390,139 +136552,43 @@ export const realSites: WebsiteData[] = [
             "usage": "General"
           }
         ]
-      },
-      {
-        "version": "v4.0",
-        "date": "2026-09-26T04:52:26.870Z",
-        "colors": [
-          {
-            "hex": "#00CBC1",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#FD968A",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#92C6A0",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#DAD2BD",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Primary"
-          }
-        ],
-        "topColors": [
-          {
-            "hex": "#00CBC1",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#FD968A",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#92C6A0",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#DAD2BD",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Primary"
-          }
-        ],
-        "textColors": [
-          {
-            "hex": "#00CBC1",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Text"
-          },
-          {
-            "hex": "#FD968A",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Text"
-          },
-          {
-            "hex": "#92C6A0",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Text"
-          },
-          {
-            "hex": "#DAD2BD",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "Text"
-          }
-        ],
-        "allColors": [
-          {
-            "hex": "#00CBC1",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "General"
-          },
-          {
-            "hex": "#FD968A",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "General"
-          },
-          {
-            "hex": "#92C6A0",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "General"
-          },
-          {
-            "hex": "#DAD2BD",
-            "name": "Custom",
-            "percentage": 25,
-            "usage": "General"
-          }
-        ]
       }
     ],
     "textColors": [
       {
-        "hex": "#82A7C8",
+        "hex": "#D6DCEC",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
         "usage": "Text"
       },
       {
         "hex": "#E1EE92",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
         "usage": "Text"
       },
       {
-        "hex": "#92C6A0",
+        "hex": "#4D5E78",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
         "usage": "Text"
       },
       {
-        "hex": "#DAD2BD",
+        "hex": "#B8C57B",
         "name": "Custom",
-        "percentage": 25,
+        "percentage": 15,
+        "usage": "Text"
+      },
+      {
+        "hex": "#EFD5B0",
+        "name": "Custom",
+        "percentage": 15,
+        "usage": "Text"
+      },
+      {
+        "hex": "#DDE4E3",
+        "name": "Custom",
+        "percentage": 8,
         "usage": "Text"
       }
     ],
@@ -147047,77 +148113,77 @@ export const realSites: WebsiteData[] = [
     "likes": 312,
     "topColors": [
       {
-        "hex": "#DF0027",
+        "hex": "#FFF",
         "name": "Custom",
-        "percentage": 6,
+        "percentage": 10,
         "usage": "Primary"
       },
       {
         "hex": "#1A1A1A",
         "name": "Custom",
-        "percentage": 4,
+        "percentage": 8,
         "usage": "Primary"
       },
       {
-        "hex": "#EEE",
+        "hex": "#DF0027",
         "name": "Custom",
-        "percentage": 4,
+        "percentage": 7,
         "usage": "Primary"
       },
       {
         "hex": "#40000B",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 4,
         "usage": "Primary"
       },
       {
         "hex": "#F8F8F8",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 4,
         "usage": "Primary"
       },
       {
         "hex": "#594200",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 4,
         "usage": "Primary"
       }
     ],
     "allColors": [
       {
-        "hex": "#DF0027",
+        "hex": "#FFF",
         "name": "Custom",
-        "percentage": 6,
+        "percentage": 10,
         "usage": "General"
       },
       {
         "hex": "#1A1A1A",
         "name": "Custom",
-        "percentage": 4,
+        "percentage": 8,
         "usage": "General"
       },
       {
-        "hex": "#EEE",
+        "hex": "#DF0027",
         "name": "Custom",
-        "percentage": 4,
+        "percentage": 7,
         "usage": "General"
       },
       {
         "hex": "#40000B",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 4,
         "usage": "General"
       },
       {
         "hex": "#F8F8F8",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 4,
         "usage": "General"
       },
       {
         "hex": "#594200",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 4,
         "usage": "General"
       },
       {
@@ -147127,51 +148193,69 @@ export const realSites: WebsiteData[] = [
         "usage": "General"
       },
       {
-        "hex": "#FFF",
+        "hex": "#EEE",
         "name": "Custom",
         "percentage": 3,
+        "usage": "General"
+      },
+      {
+        "hex": "#666",
+        "name": "Custom",
+        "percentage": 2,
+        "usage": "General"
+      },
+      {
+        "hex": "#FFF6D9",
+        "name": "Custom",
+        "percentage": 2,
+        "usage": "General"
+      },
+      {
+        "hex": "#FFDBEA",
+        "name": "Custom",
+        "percentage": 2,
         "usage": "General"
       },
       {
         "hex": "#DDD",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 2,
         "usage": "General"
       },
       {
         "hex": "#313131",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 2,
         "usage": "General"
       },
       {
         "hex": "#00D084",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 2,
         "usage": "General"
       },
       {
         "hex": "#0693E3",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 2,
         "usage": "General"
       },
       {
         "hex": "#444",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 2,
         "usage": "General"
       },
       {
         "hex": "#FFFFFF",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 2,
         "usage": "General"
       },
       {
         "hex": "#58595B",
         "name": "Custom",
-        "percentage": 3,
+        "percentage": 2,
         "usage": "General"
       },
       {
@@ -147181,13 +148265,13 @@ export const realSites: WebsiteData[] = [
         "usage": "General"
       },
       {
-        "hex": "#B3B3B3",
+        "hex": "#8D8D8D",
         "name": "Custom",
         "percentage": 1,
         "usage": "General"
       },
       {
-        "hex": "#FFDBEA",
+        "hex": "#B3B3B3",
         "name": "Custom",
         "percentage": 1,
         "usage": "General"
@@ -147365,17 +148449,382 @@ export const realSites: WebsiteData[] = [
         "name": "Custom",
         "percentage": 1,
         "usage": "General"
-      },
-      {
-        "hex": "#666",
-        "name": "Custom",
-        "percentage": 1,
-        "usage": "General"
       }
     ],
     "trendingColors": [],
-    "lastUpdated": "2026-11-28T07:37:32.470Z",
+    "lastUpdated": "2026-12-10T14:22:50.501Z",
     "versions": [
+      {
+        "version": "v4.0",
+        "date": "2026-11-28T07:37:32.470Z",
+        "colors": [
+          {
+            "hex": "#DF0027",
+            "name": "Custom",
+            "percentage": 6,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#1A1A1A",
+            "name": "Custom",
+            "percentage": 4,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#EEE",
+            "name": "Custom",
+            "percentage": 4,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#40000B",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#F8F8F8",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#594200",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "Primary"
+          }
+        ],
+        "topColors": [
+          {
+            "hex": "#DF0027",
+            "name": "Custom",
+            "percentage": 6,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#1A1A1A",
+            "name": "Custom",
+            "percentage": 4,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#EEE",
+            "name": "Custom",
+            "percentage": 4,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#40000B",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#F8F8F8",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#594200",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "Primary"
+          }
+        ],
+        "textColors": [],
+        "allColors": [
+          {
+            "hex": "#DF0027",
+            "name": "Custom",
+            "percentage": 6,
+            "usage": "General"
+          },
+          {
+            "hex": "#1A1A1A",
+            "name": "Custom",
+            "percentage": 4,
+            "usage": "General"
+          },
+          {
+            "hex": "#EEE",
+            "name": "Custom",
+            "percentage": 4,
+            "usage": "General"
+          },
+          {
+            "hex": "#40000B",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#F8F8F8",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#594200",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#590028",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFF",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#DDD",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#313131",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#00D084",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#0693E3",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#444",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFFFFF",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#58595B",
+            "name": "Custom",
+            "percentage": 3,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFEFF2",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#B3B3B3",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFDBEA",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#A0001C",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#7A00DF",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#007CBA",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#006BA1",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#005A87",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#34E2E4",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#4721FB",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#AB1DFE",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#FAACA8",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#DAD0EC",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#FAFAE1",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#67A671",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#FDD79A",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#004A59",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#330968",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#31CDCF",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#020381",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#2874FC",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#000000",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#ABB8C3",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#F78DA7",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#CF2E2E",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#FF6900",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#FCB900",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#7BDCB5",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#8ED1FC",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#9B51E0",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#ED1C24",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#0033A0",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          },
+          {
+            "hex": "#666",
+            "name": "Custom",
+            "percentage": 1,
+            "usage": "General"
+          }
+        ]
+      },
       {
         "version": "v4.0",
         "date": "2026-11-05T06:27:03.015Z",
@@ -148124,407 +149573,6 @@ export const realSites: WebsiteData[] = [
           },
           {
             "hex": "#666",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          }
-        ]
-      },
-      {
-        "version": "v4.0",
-        "date": "2026-08-13T02:48:37.388Z",
-        "colors": [
-          {
-            "hex": "#FFF",
-            "name": "Custom",
-            "percentage": 14,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#DF0027",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#1A1A1A",
-            "name": "Custom",
-            "percentage": 7,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#594200",
-            "name": "Custom",
-            "percentage": 4,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#40000B",
-            "name": "Custom",
-            "percentage": 4,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#F8F8F8",
-            "name": "Custom",
-            "percentage": 3,
-            "usage": "Primary"
-          }
-        ],
-        "topColors": [
-          {
-            "hex": "#FFF",
-            "name": "Custom",
-            "percentage": 14,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#DF0027",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#1A1A1A",
-            "name": "Custom",
-            "percentage": 7,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#594200",
-            "name": "Custom",
-            "percentage": 4,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#40000B",
-            "name": "Custom",
-            "percentage": 4,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#F8F8F8",
-            "name": "Custom",
-            "percentage": 3,
-            "usage": "Primary"
-          }
-        ],
-        "textColors": [],
-        "allColors": [
-          {
-            "hex": "#FFF",
-            "name": "Custom",
-            "percentage": 14,
-            "usage": "General"
-          },
-          {
-            "hex": "#DF0027",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "General"
-          },
-          {
-            "hex": "#1A1A1A",
-            "name": "Custom",
-            "percentage": 7,
-            "usage": "General"
-          },
-          {
-            "hex": "#594200",
-            "name": "Custom",
-            "percentage": 4,
-            "usage": "General"
-          },
-          {
-            "hex": "#40000B",
-            "name": "Custom",
-            "percentage": 4,
-            "usage": "General"
-          },
-          {
-            "hex": "#F8F8F8",
-            "name": "Custom",
-            "percentage": 3,
-            "usage": "General"
-          },
-          {
-            "hex": "#590028",
-            "name": "Custom",
-            "percentage": 3,
-            "usage": "General"
-          },
-          {
-            "hex": "#EEE",
-            "name": "Custom",
-            "percentage": 3,
-            "usage": "General"
-          },
-          {
-            "hex": "#FFF6D9",
-            "name": "Custom",
-            "percentage": 2,
-            "usage": "General"
-          },
-          {
-            "hex": "#FFDBEA",
-            "name": "Custom",
-            "percentage": 2,
-            "usage": "General"
-          },
-          {
-            "hex": "#DDD",
-            "name": "Custom",
-            "percentage": 2,
-            "usage": "General"
-          },
-          {
-            "hex": "#313131",
-            "name": "Custom",
-            "percentage": 2,
-            "usage": "General"
-          },
-          {
-            "hex": "#00D084",
-            "name": "Custom",
-            "percentage": 2,
-            "usage": "General"
-          },
-          {
-            "hex": "#0693E3",
-            "name": "Custom",
-            "percentage": 2,
-            "usage": "General"
-          },
-          {
-            "hex": "#444",
-            "name": "Custom",
-            "percentage": 2,
-            "usage": "General"
-          },
-          {
-            "hex": "#32373C",
-            "name": "Custom",
-            "percentage": 2,
-            "usage": "General"
-          },
-          {
-            "hex": "#FFEFF2",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#666",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#8D8D8D",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#B3B3B3",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#A0001C",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#7A00DF",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#007CBA",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#006BA1",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#005A87",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#34E2E4",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#4721FB",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#AB1DFE",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#FAACA8",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#DAD0EC",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#FAFAE1",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#67A671",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#FDD79A",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#004A59",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#330968",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#31CDCF",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#020381",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#2874FC",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#000000",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#ABB8C3",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#FFFFFF",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#F78DA7",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#CF2E2E",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#FF6900",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#FCB900",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#7BDCB5",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#8ED1FC",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#9B51E0",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#F3F4F5",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#E9FBE5",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#E7F5FE",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#FCF0EF",
-            "name": "Custom",
-            "percentage": 1,
-            "usage": "General"
-          },
-          {
-            "hex": "#F0F0F0",
             "name": "Custom",
             "percentage": 1,
             "usage": "General"
@@ -163911,35 +164959,89 @@ export const realSites: WebsiteData[] = [
     "likes": 163,
     "topColors": [
       {
-        "hex": "#F8F7F2",
+        "hex": "#F2BA3F",
         "name": "Custom",
-        "percentage": 50,
+        "percentage": 75,
         "usage": "Primary"
       },
       {
-        "hex": "#573631",
+        "hex": "#294134",
         "name": "Custom",
-        "percentage": 50,
+        "percentage": 25,
         "usage": "Primary"
       }
     ],
     "allColors": [
       {
-        "hex": "#F8F7F2",
+        "hex": "#F2BA3F",
         "name": "Custom",
-        "percentage": 50,
+        "percentage": 75,
         "usage": "General"
       },
       {
-        "hex": "#573631",
+        "hex": "#294134",
         "name": "Custom",
-        "percentage": 50,
+        "percentage": 25,
         "usage": "General"
       }
     ],
     "trendingColors": [],
-    "lastUpdated": "2026-12-02T21:22:21.848Z",
+    "lastUpdated": "2026-12-10T14:22:50.525Z",
     "versions": [
+      {
+        "version": "v4.0",
+        "date": "2026-12-02T21:22:21.848Z",
+        "colors": [
+          {
+            "hex": "#F8F7F2",
+            "name": "Custom",
+            "percentage": 50,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#573631",
+            "name": "Custom",
+            "percentage": 50,
+            "usage": "Primary"
+          }
+        ],
+        "topColors": [
+          {
+            "hex": "#F8F7F2",
+            "name": "Custom",
+            "percentage": 50,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#573631",
+            "name": "Custom",
+            "percentage": 50,
+            "usage": "Primary"
+          }
+        ],
+        "textColors": [
+          {
+            "hex": "#F8F7F2",
+            "name": "Custom",
+            "percentage": 50,
+            "usage": "Text"
+          }
+        ],
+        "allColors": [
+          {
+            "hex": "#F8F7F2",
+            "name": "Custom",
+            "percentage": 50,
+            "usage": "General"
+          },
+          {
+            "hex": "#573631",
+            "name": "Custom",
+            "percentage": 50,
+            "usage": "General"
+          }
+        ]
+      },
       {
         "version": "v4.0",
         "date": "2026-12-01T15:51:53.232Z",
@@ -164047,115 +165149,13 @@ export const realSites: WebsiteData[] = [
             "usage": "General"
           }
         ]
-      },
-      {
-        "version": "v4.0",
-        "date": "2026-11-24T09:46:59.480Z",
-        "colors": [
-          {
-            "hex": "#000000",
-            "name": "Custom",
-            "percentage": 40,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#292929",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#F2BA3F",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#294134",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "Primary"
-          }
-        ],
-        "topColors": [
-          {
-            "hex": "#000000",
-            "name": "Custom",
-            "percentage": 40,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#292929",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#F2BA3F",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#294134",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "Primary"
-          }
-        ],
-        "textColors": [
-          {
-            "hex": "#000000",
-            "name": "Custom",
-            "percentage": 40,
-            "usage": "Text"
-          },
-          {
-            "hex": "#292929",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "Text"
-          },
-          {
-            "hex": "#F2BA3F",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "Text"
-          }
-        ],
-        "allColors": [
-          {
-            "hex": "#000000",
-            "name": "Custom",
-            "percentage": 40,
-            "usage": "General"
-          },
-          {
-            "hex": "#292929",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "General"
-          },
-          {
-            "hex": "#F2BA3F",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "General"
-          },
-          {
-            "hex": "#294134",
-            "name": "Custom",
-            "percentage": 20,
-            "usage": "General"
-          }
-        ]
       }
     ],
     "textColors": [
       {
-        "hex": "#F8F7F2",
+        "hex": "#F2BA3F",
         "name": "Custom",
-        "percentage": 50,
+        "percentage": 75,
         "usage": "Text"
       }
     ],
@@ -179434,101 +180434,256 @@ export const realSites: WebsiteData[] = [
     "likes": 105,
     "topColors": [
       {
-        "hex": "#E0E0E0",
+        "hex": "#FFFFFF",
         "name": "Custom",
-        "percentage": 21,
-        "usage": "Primary"
-      },
-      {
-        "hex": "#FFF",
-        "name": "Custom",
-        "percentage": 17,
-        "usage": "Primary"
-      },
-      {
-        "hex": "#E10099",
-        "name": "Custom",
-        "percentage": 14,
-        "usage": "Primary"
-      },
-      {
-        "hex": "#CD4200",
-        "name": "Custom",
-        "percentage": 14,
-        "usage": "Primary"
-      },
-      {
-        "hex": "#8833FF",
-        "name": "Custom",
-        "percentage": 7,
+        "percentage": 48,
         "usage": "Primary"
       },
       {
         "hex": "#FF0DB2",
         "name": "Custom",
-        "percentage": 7,
+        "percentage": 8,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#E0E0E0",
+        "name": "Custom",
+        "percentage": 8,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#FFF",
+        "name": "Custom",
+        "percentage": 6,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#FDBB13",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "Primary"
+      },
+      {
+        "hex": "#000066",
+        "name": "Custom",
+        "percentage": 5,
         "usage": "Primary"
       }
     ],
     "allColors": [
       {
-        "hex": "#E0E0E0",
+        "hex": "#FFFFFF",
         "name": "Custom",
-        "percentage": 21,
-        "usage": "General"
-      },
-      {
-        "hex": "#FFF",
-        "name": "Custom",
-        "percentage": 17,
-        "usage": "General"
-      },
-      {
-        "hex": "#E10099",
-        "name": "Custom",
-        "percentage": 14,
-        "usage": "General"
-      },
-      {
-        "hex": "#CD4200",
-        "name": "Custom",
-        "percentage": 14,
-        "usage": "General"
-      },
-      {
-        "hex": "#8833FF",
-        "name": "Custom",
-        "percentage": 7,
+        "percentage": 48,
         "usage": "General"
       },
       {
         "hex": "#FF0DB2",
         "name": "Custom",
-        "percentage": 7,
+        "percentage": 8,
         "usage": "General"
       },
       {
-        "hex": "#FFFFFF",
+        "hex": "#E0E0E0",
         "name": "Custom",
-        "percentage": 7,
+        "percentage": 8,
         "usage": "General"
       },
       {
-        "hex": "#010C1D",
+        "hex": "#FFF",
         "name": "Custom",
-        "percentage": 7,
+        "percentage": 6,
+        "usage": "General"
+      },
+      {
+        "hex": "#FDBB13",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "General"
+      },
+      {
+        "hex": "#000066",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "General"
+      },
+      {
+        "hex": "#E10099",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "General"
+      },
+      {
+        "hex": "#CD4200",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "General"
+      },
+      {
+        "hex": "#021D49",
+        "name": "Custom",
+        "percentage": 3,
+        "usage": "General"
+      },
+      {
+        "hex": "#315788",
+        "name": "Custom",
+        "percentage": 3,
+        "usage": "General"
+      },
+      {
+        "hex": "#8833FF",
+        "name": "Custom",
+        "percentage": 3,
         "usage": "General"
       },
       {
         "hex": "#C8C8C8",
         "name": "Custom",
-        "percentage": 7,
+        "percentage": 3,
         "usage": "General"
       }
     ],
     "trendingColors": [],
-    "lastUpdated": "2026-07-15T03:31:15.550Z",
+    "lastUpdated": "2026-12-10T14:22:50.542Z",
     "versions": [
+      {
+        "version": "v4.0",
+        "date": "2026-07-15T03:31:15.550Z",
+        "colors": [
+          {
+            "hex": "#E0E0E0",
+            "name": "Custom",
+            "percentage": 21,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#FFF",
+            "name": "Custom",
+            "percentage": 17,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#E10099",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#CD4200",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#8833FF",
+            "name": "Custom",
+            "percentage": 7,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#FF0DB2",
+            "name": "Custom",
+            "percentage": 7,
+            "usage": "Primary"
+          }
+        ],
+        "topColors": [
+          {
+            "hex": "#E0E0E0",
+            "name": "Custom",
+            "percentage": 21,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#FFF",
+            "name": "Custom",
+            "percentage": 17,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#E10099",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#CD4200",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#8833FF",
+            "name": "Custom",
+            "percentage": 7,
+            "usage": "Primary"
+          },
+          {
+            "hex": "#FF0DB2",
+            "name": "Custom",
+            "percentage": 7,
+            "usage": "Primary"
+          }
+        ],
+        "textColors": [],
+        "allColors": [
+          {
+            "hex": "#E0E0E0",
+            "name": "Custom",
+            "percentage": 21,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFF",
+            "name": "Custom",
+            "percentage": 17,
+            "usage": "General"
+          },
+          {
+            "hex": "#E10099",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "General"
+          },
+          {
+            "hex": "#CD4200",
+            "name": "Custom",
+            "percentage": 14,
+            "usage": "General"
+          },
+          {
+            "hex": "#8833FF",
+            "name": "Custom",
+            "percentage": 7,
+            "usage": "General"
+          },
+          {
+            "hex": "#FF0DB2",
+            "name": "Custom",
+            "percentage": 7,
+            "usage": "General"
+          },
+          {
+            "hex": "#FFFFFF",
+            "name": "Custom",
+            "percentage": 7,
+            "usage": "General"
+          },
+          {
+            "hex": "#010C1D",
+            "name": "Custom",
+            "percentage": 7,
+            "usage": "General"
+          },
+          {
+            "hex": "#C8C8C8",
+            "name": "Custom",
+            "percentage": 7,
+            "usage": "General"
+          }
+        ]
+      },
       {
         "version": "v4.0",
         "date": "2026-07-10T04:16:34.223Z",
@@ -179828,171 +180983,46 @@ export const realSites: WebsiteData[] = [
             "usage": "General"
           }
         ]
-      },
-      {
-        "version": "v4.0",
-        "date": "2026-06-26T04:36:20.308Z",
-        "colors": [
-          {
-            "hex": "#FFFFFF",
-            "name": "Custom",
-            "percentage": 42,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#021D49",
-            "name": "Custom",
-            "percentage": 13,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#315788",
-            "name": "Custom",
-            "percentage": 13,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#E0E0E0",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#FF0DB2",
-            "name": "Custom",
-            "percentage": 5,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#E10099",
-            "name": "Custom",
-            "percentage": 5,
-            "usage": "Primary"
-          }
-        ],
-        "topColors": [
-          {
-            "hex": "#FFFFFF",
-            "name": "Custom",
-            "percentage": 42,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#021D49",
-            "name": "Custom",
-            "percentage": 13,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#315788",
-            "name": "Custom",
-            "percentage": 13,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#E0E0E0",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#FF0DB2",
-            "name": "Custom",
-            "percentage": 5,
-            "usage": "Primary"
-          },
-          {
-            "hex": "#E10099",
-            "name": "Custom",
-            "percentage": 5,
-            "usage": "Primary"
-          }
-        ],
-        "textColors": [
-          {
-            "hex": "#FFFFFF",
-            "name": "Custom",
-            "percentage": 39,
-            "usage": "Text"
-          },
-          {
-            "hex": "#021D49",
-            "name": "Custom",
-            "percentage": 13,
-            "usage": "Text"
-          },
-          {
-            "hex": "#315788",
-            "name": "Custom",
-            "percentage": 13,
-            "usage": "Text"
-          }
-        ],
-        "allColors": [
-          {
-            "hex": "#FFFFFF",
-            "name": "Custom",
-            "percentage": 42,
-            "usage": "General"
-          },
-          {
-            "hex": "#021D49",
-            "name": "Custom",
-            "percentage": 13,
-            "usage": "General"
-          },
-          {
-            "hex": "#315788",
-            "name": "Custom",
-            "percentage": 13,
-            "usage": "General"
-          },
-          {
-            "hex": "#E0E0E0",
-            "name": "Custom",
-            "percentage": 8,
-            "usage": "General"
-          },
-          {
-            "hex": "#FF0DB2",
-            "name": "Custom",
-            "percentage": 5,
-            "usage": "General"
-          },
-          {
-            "hex": "#E10099",
-            "name": "Custom",
-            "percentage": 5,
-            "usage": "General"
-          },
-          {
-            "hex": "#CD4200",
-            "name": "Custom",
-            "percentage": 5,
-            "usage": "General"
-          },
-          {
-            "hex": "#FFF",
-            "name": "Custom",
-            "percentage": 4,
-            "usage": "General"
-          },
-          {
-            "hex": "#8833FF",
-            "name": "Custom",
-            "percentage": 3,
-            "usage": "General"
-          },
-          {
-            "hex": "#C8C8C8",
-            "name": "Custom",
-            "percentage": 3,
-            "usage": "General"
-          }
-        ]
       }
     ],
-    "textColors": []
+    "textColors": [
+      {
+        "hex": "#FFFFFF",
+        "name": "Custom",
+        "percentage": 46,
+        "usage": "Text"
+      },
+      {
+        "hex": "#FDBB13",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "Text"
+      },
+      {
+        "hex": "#000066",
+        "name": "Custom",
+        "percentage": 5,
+        "usage": "Text"
+      },
+      {
+        "hex": "#FF0DB2",
+        "name": "Custom",
+        "percentage": 3,
+        "usage": "Text"
+      },
+      {
+        "hex": "#021D49",
+        "name": "Custom",
+        "percentage": 3,
+        "usage": "Text"
+      },
+      {
+        "hex": "#315788",
+        "name": "Custom",
+        "percentage": 3,
+        "usage": "Text"
+      }
+    ]
   },
   {
     "id": "north-carolina-state-university",
