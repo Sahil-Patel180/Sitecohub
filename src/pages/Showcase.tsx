@@ -1,14 +1,15 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useSearchParams } from 'react-router-dom';
-import { websites } from '../data/mockData';
-import type { WebsiteData } from '../data/mockData';
+import type { WebsiteData } from '../data/types';
+import { useSites } from '../data/SitesContext';
 import SiteCard from '../components/SiteCard';
 import DetailView from '../components/DetailView';
 import SearchableSelect from '../components/SearchableSelect';
 import { Search, SlidersHorizontal, ArrowUpDown, X, Filter, Heart, Palette } from 'lucide-react';
 
 export default function Showcase() {
+    const { sites: websites, loading, error } = useSites();
     const [selectedSite, setSelectedSite] = useState<WebsiteData | null>(null);
     const [searchQuery, setSearchQuery] = useState('');
     const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
@@ -30,7 +31,7 @@ export default function Showcase() {
                 setSelectedSite(site);
             }
         }
-    }, [searchParams]);
+    }, [searchParams, websites]);
 
     // Debounce search update
     useEffect(() => {
@@ -156,9 +157,16 @@ export default function Showcase() {
         });
 
         return result;
-    }, [searchQuery, selectedCategory, selectedStyle, selectedColorFamily, sortBy, showLikedOnly, likedSiteIds]); // likedSiteIds dependency ensures refresh
+    }, [websites, searchQuery, selectedCategory, selectedStyle, selectedColorFamily, sortBy, showLikedOnly, likedSiteIds]); // likedSiteIds dependency ensures refresh
 
     const activeFilterCount = (selectedCategory ? 1 : 0) + (selectedStyle ? 1 : 0) + (selectedColorFamily ? 1 : 0) + (showLikedOnly ? 1 : 0);
+
+    if (loading) {
+        return <div className="pt-20 px-6 max-w-7xl mx-auto text-center text-[#666]">Loading palettes…</div>;
+    }
+    if (error) {
+        return <div className="pt-20 px-6 max-w-7xl mx-auto text-center text-red-400">Could not load data: {error}</div>;
+    }
 
     return (
         <div className="pt-12 md:pt-20 px-6 max-w-7xl mx-auto min-h-[calc(100vh-80px)]">

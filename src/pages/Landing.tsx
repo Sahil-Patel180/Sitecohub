@@ -2,9 +2,10 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Layers, Zap, TrendingUp } from 'lucide-react';
 import { Marquee } from '../components/Marquee';
-import { realSites } from '../data/realSites';
+import { useSites } from '../data/SitesContext';
 
 export default function Landing() {
+    const { sites } = useSites();
     return (
         <div className="relative overflow-hidden">
             {/* Abstract Background */}
@@ -97,8 +98,8 @@ export default function Landing() {
                     <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-[#0a0a0a] via-[#0a0a0a]/80 to-transparent z-20 pointer-events-none" />
 
                     <div className="flex flex-col gap-12">
-                        <Marquee items={realSites.slice(0, 15)} direction="left" speed={30} />
-                        <Marquee items={realSites.slice(15, 30)} direction="right" speed={40} />
+                        <Marquee items={sites.slice(0, 15)} direction="left" speed={30} />
+                        <Marquee items={sites.slice(15, 30)} direction="right" speed={40} />
                     </div>
                 </div>
             </section>

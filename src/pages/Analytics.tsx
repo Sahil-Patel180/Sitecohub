@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
-import { websites } from '../data/mockData';
+import { useSites } from '../data/SitesContext';
+import ColorInsights from '../components/ColorInsights';
 import { PieChart, Pie, Cell, ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, Legend } from 'recharts';
 import { useNavigate } from 'react-router-dom';
 import { getNearestColorFamily } from '../utils/colorUtils';
@@ -19,6 +20,14 @@ export default function Analytics() {
         window.addEventListener('resize', checkMobile);
         return () => window.removeEventListener('resize', checkMobile);
     }, []);
+
+    const { sites: websites, loading, error } = useSites();
+    if (loading) {
+        return <div className="pt-8 md:pt-20 px-4 md:px-6 max-w-7xl mx-auto pb-12 text-center text-[#666]">Loading analytics…</div>;
+    }
+    if (error) {
+        return <div className="pt-8 md:pt-20 px-4 md:px-6 max-w-7xl mx-auto pb-12 text-center text-red-400">Could not load data: {error}</div>;
+    }
 
     // 1. Calculate Dominant Colors Aggregate
     const colorCounts: Record<string, number> = {};
@@ -287,6 +296,8 @@ export default function Analytics() {
                     </div>
                 </motion.div>
             </div>
+
+            <ColorInsights />
         </div>
     );
 }

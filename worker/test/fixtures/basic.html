@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+<style>
+  :root { --brand: #0f62fe; --ink: #161616; }
+  body { margin: 0; background: #ffffff; color: var(--ink); font: 16px sans-serif; }
+  header { background: #161616; color: #fff; height: 64px; }
+  .hero { background: linear-gradient(90deg, #0f62fe, #8a3ffc); height: 300px; }
+  .btn { background: var(--brand); color: #fff; padding: 12px 24px; border: 0; }
+  .card { border: 1px solid #e0e0e0; padding: 16px; margin: 16px; background: rgba(0,0,0,0.04); }
+  a { color: #0043ce; }
+  .hidden { display: none; background: #ff0000; }
+</style>
+</head>
+<body>
+  <header>Brand header text</header>
+  <div class="hero"></div>
+  <button class="btn">Get started</button>
+  <div class="card">Card body text <a href="/pricing">Pricing link</a></div>
+  <svg width="48" height="48"><circle cx="24" cy="24" r="20" fill="#24a148"/></svg>
+  <div class="hidden">should not count</div>
+  <my-widget></my-widget>
+  <script>
+    customElements.define('my-widget', class extends HTMLElement {
+      constructor() { super(); const r = this.attachShadow({ mode: 'open' });
+        r.innerHTML = '<div style="background:#ff832b;width:200px;height:50px">shadow</div>'; }
+    });
+  </script>
+</body>
+</html>

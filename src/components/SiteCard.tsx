@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import type { WebsiteData } from '../data/mockData';
+import type { WebsiteData } from '../data/types';
 import { Heart } from 'lucide-react';
 
 interface SiteCardProps {

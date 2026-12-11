@@ -1,8 +1,7 @@
 import { useState, useMemo } from 'react';
 import { motion } from 'framer-motion';
-import type { WebsiteData, Color } from '../data/mockData';
-import { realSites } from '../data/realSites';
-import { getGlobalTrendingColors } from '../utils/analytics';
+import type { WebsiteData, Color } from '../data/types';
+import { useSites } from '../data/SitesContext';
 import { X, ExternalLink, Calendar, History, TrendingUp, Clock, Copy, Check } from 'lucide-react';
 import { format, isSameDay } from 'date-fns';
 
@@ -11,20 +10,10 @@ interface DetailViewProps {
     onClose: () => void;
 }
 
-// Calculate global trends once outside the component to avoid expensive re-calcs
-// This assumes realSites doesn't change during the session, which is true for the static file.
-const GLOBAL_TREND_LIMIT = 50;
-let globalTrendingStats: { hex: string }[] = [];
-try {
-    if (realSites && Array.isArray(realSites)) {
-        globalTrendingStats = getGlobalTrendingColors(realSites, GLOBAL_TREND_LIMIT);
-    }
-} catch (e) {
-    console.error("Failed to calculate global trends", e);
-}
-const globalTrendingHexSet = new Set(globalTrendingStats.map(s => s.hex));
+
 
 export default function DetailView({ site, onClose }: DetailViewProps) {
+    const { trendingHex } = useSites();
     const [showAllColors, setShowAllColors] = useState(false);
     const [activeVersionId, setActiveVersionId] = useState<string | null>(null);
 
@@ -58,14 +47,14 @@ export default function DetailView({ site, onClose }: DetailViewProps) {
 
         // Check topColors first
         site.topColors.forEach(c => {
-            if (globalTrendingHexSet.has(c.hex.toLowerCase()) && !seen.has(c.hex.toLowerCase())) {
+            if (trendingHex.has(c.hex.toUpperCase()) && !seen.has(c.hex.toLowerCase())) {
                 trending.push(c);
                 seen.add(c.hex.toLowerCase());
             }
         });
 
         return trending;
-    }, [site]);
+    }, [site, trendingHex]);
 
     return (
         <>
